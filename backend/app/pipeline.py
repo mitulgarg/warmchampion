@@ -9,7 +9,7 @@ from __future__ import annotations
 
 import json
 import logging
-from collections.abc import Iterator
+from collections.abc import Callable, Iterator
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -112,13 +112,17 @@ def _process(champion: Champion) -> Iterator[dict]:
         yield {"type": "entry", "entry": None}
 
 
-def iter_pipeline(watchlist_path: Path | None = None) -> Iterator[dict]:
+def iter_pipeline(
+    watchlist_path: Path | None = None, should_stop: Callable[[], bool] | None = None
+) -> Iterator[dict]:
     """Yield log / progress / result events as the pipeline runs.
 
-    Cancellation: this is a sync generator served via StreamingResponse. When the
-    client closes the SSE connection (the Abort button), the generator is closed
-    at its next yield boundary — so the run stops after the current champion, and
-    no `result` event fires, meaning nothing is saved to history.
+    Cancellation: `should_stop()` is checked before starting each champion. The
+    caller (main.py) runs this generator on a background thread and sets a flag
+    when the client disconnects — a plain `GeneratorExit` doesn't reach a
+    separate thread, so this explicit check is what makes Abort work when the
+    pipeline is driven off-thread (needed for the SSE heartbeat, see main.py).
+    On stop, no `result` event fires, so nothing is saved to history.
     """
     config.require_live_keys()
     logs: list[dict] = []
@@ -138,6 +142,9 @@ def iter_pipeline(watchlist_path: Path | None = None) -> Iterator[dict]:
 
     entries: list[dict] = []
     for i, champion in enumerate(champions):
+        if should_stop is not None and should_stop():
+            yield emit(_log_event("WARN", "run", f"stopped early after {i}/{total} champions (aborted)"))
+            return
         for event in _process(champion):
             if event["type"] == "entry":
                 if event["entry"] is not None:
