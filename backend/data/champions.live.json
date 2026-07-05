@@ -1,0 +1,65 @@
+{
+  "_note": "LIVE champion watchlist — real public LinkedIn profiles whose moves are corroborated by the Crustdata API. last_known_employer is a genuine former employer (the account they championed); the pipeline re-enriches live and detects the move to their current employer, scores every one, and the Briefing surfaces only the top-N. Replace with your own verified champions for a real engagement.",
+  "champions": [
+    {
+      "name": "Jeff Weiner",
+      "linkedin_url": "https://www.linkedin.com/in/jeffweiner08/",
+      "last_known_employer": "LinkedIn",
+      "customer_account": "LinkedIn"
+    },
+    {
+      "name": "Reid Hoffman",
+      "linkedin_url": "https://www.linkedin.com/in/reidhoffman/",
+      "last_known_employer": "LinkedIn",
+      "customer_account": "LinkedIn"
+    },
+    {
+      "name": "Parker Conrad",
+      "linkedin_url": "https://www.linkedin.com/in/parkerconrad/",
+      "last_known_employer": "Zenefits",
+      "customer_account": "Zenefits"
+    },
+    {
+      "name": "Dylan Field",
+      "linkedin_url": "https://www.linkedin.com/in/dylanfield/",
+      "last_known_employer": "Flipboard",
+      "customer_account": "Flipboard"
+    },
+    {
+      "name": "Hiten Shah",
+      "linkedin_url": "https://www.linkedin.com/in/hnshah/",
+      "last_known_employer": "Kissmetrics",
+      "customer_account": "Kissmetrics"
+    },
+    {
+      "name": "Lenny Rachitsky",
+      "linkedin_url": "https://www.linkedin.com/in/lennyrachitsky/",
+      "last_known_employer": "Airbnb",
+      "customer_account": "Airbnb"
+    },
+    {
+      "name": "Patrick Collison",
+      "linkedin_url": "https://www.linkedin.com/in/patrickcollison/",
+      "last_known_employer": "Auctomatic",
+      "customer_account": "Auctomatic"
+    },
+    {
+      "name": "Arianna Huffington",
+      "linkedin_url": "https://www.linkedin.com/in/ariannahuffington/",
+      "last_known_employer": "The Huffington Post",
+      "customer_account": "The Huffington Post"
+    },
+    {
+      "name": "Kevin Systrom",
+      "linkedin_url": "https://www.linkedin.com/in/kevinsystrom/",
+      "last_known_employer": "Instagram",
+      "customer_account": "Instagram"
+    },
+    {
+      "name": "Melanie Perkins",
+      "linkedin_url": "https://www.linkedin.com/in/melanieperkins/",
+      "last_known_employer": "Weber Shandwick",
+      "customer_account": "Weber Shandwick"
+    }
+  ]
+}

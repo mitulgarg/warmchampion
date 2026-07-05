@@ -1,0 +1,11 @@
+# build context hygiene — keep secrets and heavy/regenerable dirs out of the image
+.git
+**/.venv
+**/node_modules
+**/dist
+**/__pycache__
+**/.pytest_cache
+backend/output
+backend/.env
+*.md
+.claude

@@ -1,0 +1,95 @@
+{
+  "_note": "Crustdata potential-champion guess #1 — GTM, growth, sales & data-tooling leaders (Crustdata's bullseye ICP: people who run growth/RevOps or build GTM-data products). All real public LinkedIn profiles verified via the Crustdata API; each last_known_employer is a genuine former employer, and the current company (the expansion target) is a Crustdata-ICP company. ",
+  "champions": [
+    {
+      "name": "Kareem Amin",
+      "linkedin_url": "https://www.linkedin.com/in/kareemamin/",
+      "last_known_employer": "The Wall Street Journal",
+      "customer_account": "The Wall Street Journal"
+    },
+    {
+      "name": "Amanda Kahlow",
+      "linkedin_url": "https://www.linkedin.com/in/amandakahlow/",
+      "last_known_employer": "6sense",
+      "customer_account": "6sense"
+    },
+    {
+      "name": "Elena Verna",
+      "linkedin_url": "https://www.linkedin.com/in/elenaverna/",
+      "last_known_employer": "Miro",
+      "customer_account": "Miro"
+    },
+    {
+      "name": "Maggie Hott",
+      "linkedin_url": "https://www.linkedin.com/in/maggiehott/",
+      "last_known_employer": "Slack",
+      "customer_account": "Slack"
+    },
+    {
+      "name": "Leah Tharin",
+      "linkedin_url": "https://www.linkedin.com/in/leahtharin/",
+      "last_known_employer": "Smallpdf",
+      "customer_account": "Smallpdf"
+    },
+    {
+      "name": "Sarah Franklin",
+      "linkedin_url": "https://www.linkedin.com/in/sarahfranklin/",
+      "last_known_employer": "Salesforce",
+      "customer_account": "Salesforce"
+    },
+    {
+      "name": "Dave Gerhardt",
+      "linkedin_url": "https://www.linkedin.com/in/davegerhardt/",
+      "last_known_employer": "Drift",
+      "customer_account": "Drift"
+    },
+    {
+      "name": "Hiten Shah",
+      "linkedin_url": "https://www.linkedin.com/in/hnshah/",
+      "last_known_employer": "Kissmetrics",
+      "customer_account": "Kissmetrics"
+    },
+    {
+      "name": "Godard Abel",
+      "linkedin_url": "https://www.linkedin.com/in/godardabel/",
+      "last_known_employer": "Salesforce",
+      "customer_account": "Salesforce"
+    },
+    {
+      "name": "Bipul Sinha",
+      "linkedin_url": "https://www.linkedin.com/in/bipulsinha/",
+      "last_known_employer": "Lightspeed",
+      "customer_account": "Lightspeed"
+    },
+    {
+      "name": "Parker Conrad",
+      "linkedin_url": "https://www.linkedin.com/in/parkerconrad/",
+      "last_known_employer": "Zenefits",
+      "customer_account": "Zenefits"
+    },
+    {
+      "name": "Patrick Collison",
+      "linkedin_url": "https://www.linkedin.com/in/patrickcollison/",
+      "last_known_employer": "Auctomatic",
+      "customer_account": "Auctomatic"
+    },
+    {
+      "name": "Maia Winokur",
+      "linkedin_url": "https://www.linkedin.com/in/maiawinokur/",
+      "last_known_employer": "Oracle Corporation",
+      "customer_account": "Oracle Corporation"
+    },
+    {
+      "name": "Sarah Bennett",
+      "linkedin_url": "https://www.linkedin.com/in/sarah-bennett-331a21/",
+      "last_known_employer": "Citrix",
+      "customer_account": "Citrix"
+    },
+    {
+      "name": "Allan Yeoh",
+      "linkedin_url": "https://www.linkedin.com/in/allan-yeoh/",
+      "last_known_employer": "Cisco Systems",
+      "customer_account": "Cisco Systems"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+output/
+backend/runs/
+.venv/
+venv/
+backend/.env
+warmchampion/backend/.env
+warmchampion/docs
+docs/watchlist-data-methods.md
+
+# frontend
+node_modules/
+dist/
+frontend/dist/
+*.local

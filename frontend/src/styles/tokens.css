@@ -1,0 +1,84 @@
+:root {
+  /* Surfaces — warm, light-luxury paper */
+  --color-bg: oklch(98.5% 0.006 95);
+  --color-surface: oklch(100% 0 0);
+  --color-surface-2: oklch(97.2% 0.006 95);
+  --color-text: oklch(24% 0.02 265);
+  --color-text-muted: oklch(52% 0.02 265);
+  --color-border: oklch(91% 0.008 265);
+
+  /* Semantic accents */
+  --color-accent: oklch(52% 0.17 285); /* indigo — expansion / prioritize */
+  --color-accent-soft: oklch(95.5% 0.03 285);
+  --color-risk: oklch(56% 0.16 32); /* terracotta — churn */
+  --color-risk-soft: oklch(95.5% 0.035 32);
+  --color-amber: oklch(66% 0.13 70); /* consider */
+  --color-amber-soft: oklch(95% 0.05 75);
+  --color-neutral: oklch(60% 0.008 265); /* note */
+  --color-neutral-soft: oklch(95% 0.004 265);
+  --color-positive: oklch(58% 0.13 155); /* growth / hiring strong */
+
+  /* Radius + depth */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --shadow-card: 0 1px 2px oklch(0% 0 0 / 0.04), 0 10px 30px oklch(0% 0 0 / 0.06);
+  --shadow-soft: 0 1px 2px oklch(0% 0 0 / 0.04);
+
+  /* Rhythm */
+  --space-section: clamp(2rem, 1.4rem + 2.4vw, 3.75rem);
+
+  /* Type */
+  --font-sans: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  --text-hero: clamp(1.9rem, 1.3rem + 2vw, 2.75rem);
+  --text-lead: clamp(1rem, 0.95rem + 0.3vw, 1.1rem);
+
+  --duration: 200ms;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: oklch(18% 0.012 265);
+    --color-surface: oklch(22% 0.014 265);
+    --color-surface-2: oklch(25% 0.014 265);
+    --color-text: oklch(94% 0.008 265);
+    --color-text-muted: oklch(70% 0.015 265);
+    --color-border: oklch(32% 0.014 265);
+
+    --color-accent: oklch(72% 0.15 285);
+    --color-accent-soft: oklch(30% 0.05 285);
+    --color-risk: oklch(70% 0.14 34);
+    --color-risk-soft: oklch(30% 0.05 34);
+    --color-amber: oklch(78% 0.12 75);
+    --color-amber-soft: oklch(32% 0.05 75);
+    --color-neutral: oklch(68% 0.01 265);
+    --color-neutral-soft: oklch(28% 0.008 265);
+    --color-positive: oklch(72% 0.12 155);
+
+    --shadow-card: 0 1px 2px oklch(0% 0 0 / 0.3), 0 12px 32px oklch(0% 0 0 / 0.35);
+  }
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+}
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --color-bg: oklch(18% 0.012 265);
+  --color-surface: oklch(22% 0.014 265);
+  --color-surface-2: oklch(25% 0.014 265);
+  --color-text: oklch(94% 0.008 265);
+  --color-text-muted: oklch(70% 0.015 265);
+  --color-border: oklch(32% 0.014 265);
+  --color-accent: oklch(72% 0.15 285);
+  --color-accent-soft: oklch(30% 0.05 285);
+  --color-risk: oklch(70% 0.14 34);
+  --color-risk-soft: oklch(30% 0.05 34);
+  --color-amber: oklch(78% 0.12 75);
+  --color-amber-soft: oklch(32% 0.05 75);
+  --color-neutral: oklch(68% 0.01 265);
+  --color-neutral-soft: oklch(28% 0.008 265);
+  --color-positive: oklch(72% 0.12 155);
+}

@@ -1,0 +1,77 @@
+{
+  "_note": "Crustdata potential-champion guess #2 — probable champions at Crustdata accounts. The churn-risk angle: an advocate who sat at a large data-buying account and has since left. All real public LinkedIn profiles verified via the Crustdata API; each last_known_employer / customer_account is a genuine former employer of that person.",
+  "champions": [
+    {
+      "name": "Fidji Simo",
+      "linkedin_url": "https://www.linkedin.com/in/fidjisimo/",
+      "last_known_employer": "Meta",
+      "customer_account": "Meta"
+    },
+    {
+      "name": "Barry Salzberg",
+      "linkedin_url": "https://www.linkedin.com/in/barrysalzberg/",
+      "last_known_employer": "Deloitte",
+      "customer_account": "Deloitte"
+    },
+    {
+      "name": "Deborah Liu",
+      "linkedin_url": "https://www.linkedin.com/in/deborahliu/",
+      "last_known_employer": "Meta",
+      "customer_account": "Meta"
+    },
+    {
+      "name": "Reid Hoffman",
+      "linkedin_url": "https://www.linkedin.com/in/reidhoffman/",
+      "last_known_employer": "LinkedIn",
+      "customer_account": "LinkedIn"
+    },
+    {
+      "name": "Jeff Weiner",
+      "linkedin_url": "https://www.linkedin.com/in/jeffweiner08/",
+      "last_known_employer": "LinkedIn",
+      "customer_account": "LinkedIn"
+    },
+    {
+      "name": "Arianna Huffington",
+      "linkedin_url": "https://www.linkedin.com/in/ariannahuffington/",
+      "last_known_employer": "The Huffington Post",
+      "customer_account": "The Huffington Post"
+    },
+    {
+      "name": "Kevin Systrom",
+      "linkedin_url": "https://www.linkedin.com/in/kevinsystrom/",
+      "last_known_employer": "Instagram",
+      "customer_account": "Instagram"
+    },
+    {
+      "name": "Dylan Field",
+      "linkedin_url": "https://www.linkedin.com/in/dylanfield/",
+      "last_known_employer": "Flipboard",
+      "customer_account": "Flipboard"
+    },
+    {
+      "name": "Melanie Perkins",
+      "linkedin_url": "https://www.linkedin.com/in/melanieperkins/",
+      "last_known_employer": "Weber Shandwick",
+      "customer_account": "Weber Shandwick"
+    },
+    {
+      "name": "Xin Lei",
+      "linkedin_url": "https://www.linkedin.com/in/xinlei/",
+      "last_known_employer": "Microsoft",
+      "customer_account": "Microsoft"
+    },
+    {
+      "name": "Yoni Acriche",
+      "linkedin_url": "https://www.linkedin.com/in/yoni-acriche/",
+      "last_known_employer": "eBay",
+      "customer_account": "eBay"
+    },
+    {
+      "name": "Willie Pang",
+      "linkedin_url": "https://www.linkedin.com/in/williepang/",
+      "last_known_employer": "Yahoo",
+      "customer_account": "Yahoo"
+    }
+  ]
+}

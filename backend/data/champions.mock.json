@@ -1,0 +1,23 @@
+{
+  "_note": "MOCK fallback watchlist — fictional champions that resolve against mock_data fixtures, so the pipeline runs end-to-end with zero API keys (WARMPATH_MOCK=1). The real watchlist lives in champions.live.json.",
+  "champions": [
+    {
+      "name": "Jane Doe",
+      "linkedin_url": "https://linkedin.com/in/jane-doe-sample",
+      "last_known_employer": "Acme Analytics",
+      "customer_account": "Acme Analytics"
+    },
+    {
+      "name": "Raj Patel",
+      "linkedin_url": "https://linkedin.com/in/raj-patel-sample",
+      "last_known_employer": "Globex Corp",
+      "customer_account": "Globex Corp"
+    },
+    {
+      "name": "Maria Chen",
+      "linkedin_url": "https://linkedin.com/in/maria-chen-sample",
+      "last_known_employer": "Initech",
+      "customer_account": "Initech"
+    }
+  ]
+}
